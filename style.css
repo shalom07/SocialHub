@@ -1,0 +1,170 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: #eef4ff;
+}
+
+.header {
+    padding: 25px;
+    background: #101827;
+    border-bottom: 1px solid #263149;
+}
+
+.header h1 {
+    color: #4ce0e8;
+    margin: 0;
+}
+
+.header p {
+    color: #9eabc0;
+}
+
+.navigation {
+    display: flex;
+    gap: 10px;
+    padding: 15px 25px;
+    background: #0b1422;
+}
+
+button {
+    background: #4ce0e8;
+    color: #07131e;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+main {
+    padding: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.hidden {
+    display: none;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.stat-card {
+    background: #101827;
+    padding: 20px;
+    border: 1px solid #263149;
+    border-radius: 12px;
+}
+
+.stat-card p {
+    font-size: 28px;
+    color: #4ce0e8;
+    font-weight: bold;
+}
+
+form {
+    background: #101827;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 600px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    background: #080d18;
+    color: white;
+    border: 1px solid #263149;
+    border-radius: 8px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.platforms {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.platforms label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.platforms input {
+    width: auto;
+}
+
+form button {
+    margin-top: 20px;
+}
+
+.post-card {
+    background: #101827;
+    padding: 20px;
+    margin-top: 15px;
+    border: 1px solid #263149;
+    border-radius: 12px;
+}
+
+.post-card h3 {
+    color: #4ce0e8;
+}
+
+.post-card p {
+    color: #aab8cb;
+    line-height: 1.6;
+}
+
+.post-card button {
+    margin-right: 8px;
+    margin-top: 10px;
+}
+
+.delete-button {
+    background: #e45b6b;
+    color: white;
+}
+
+@media (max-width: 650px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+    }
+
+    main {
+        padding: 15px;
+    }
+}

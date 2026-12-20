@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SocialHub | Social Media Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>SocialHub</h1>
+        <p>Your Social Media Command Center</p>
+    </header>
+
+    <nav class="navigation">
+        <button onclick="showSection('dashboard')">
+            Dashboard
+        </button>
+
+        <button onclick="showSection('composer')">
+            Create Post
+        </button>
+
+        <button onclick="showSection('planner')">
+            Content Planner
+        </button>
+    </nav>
+
+    <main>
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="section">
+
+            <h2>Dashboard</h2>
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <h3>Total Posts</h3>
+                    <p id="totalPosts">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Drafts</h3>
+                    <p id="totalDrafts">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Scheduled</h3>
+                    <p id="totalScheduled">0</p>
+                </div>
+
+            </div>
+
+            <h3>Recent Content</h3>
+
+            <div id="recentPosts"></div>
+
+        </section>
+
+
+        <!-- POST COMPOSER -->
+        <section id="composer" class="section hidden">
+
+            <h2>Create Social Media Post</h2>
+
+            <form id="postForm">
+
+                <label for="postTitle">
+                    Post Title
+                </label>
+
+                <input
+                    type="text"
+                    id="postTitle"
+                    placeholder="Enter post title"
+                    required
+                >
+
+                <label for="postCaption">
+                    Caption
+                </label>
+
+                <textarea
+                    id="postCaption"
+                    placeholder="Write your caption..."
+                    required
+                ></textarea>
+
+                <label>Select Platforms</label>
+
+                <div class="platforms">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="platform"
+                            value="Instagram"
+                        >
+                        Instagram
+                    </label>
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="platform"
+                            value="TikTok"
+                        >
+                        TikTok
+                    </label>
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="platform"
+                            value="Facebook"
+                        >
+                        Facebook
+                    </label>
+
+                </div>
+
+                <label for="postDate">
+                    Schedule Date
+                </label>
+
+                <input
+                    type="datetime-local"
+                    id="postDate"
+                >
+
+                <label for="postStatus">
+                    Post Status
+                </label>
+
+                <select id="postStatus">
+
+                    <option value="Draft">
+                        Draft
+                    </option>
+
+                    <option value="Scheduled">
+                        Scheduled
+                    </option>
+
+                </select>
+
+                <button type="submit">
+                    Save Post
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- CONTENT PLANNER -->
+        <section id="planner" class="section hidden">
+
+            <h2>Content Planner</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search posts..."
+            >
+
+            <div id="postList"></div>
+
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
+
